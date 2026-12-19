@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Dataset and database
+data/
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local files
+.DS_Store
+Thumbs.db
